@@ -1,0 +1,6 @@
+{
+  "name": "3D Portfolio Resume",
+  "description": "An interactive full-stack portfolio resume in Apple's Liquid Glass design language, featuring an integrated Gemini 3.5 Career Agent, physics orbits, and Higgsfield video creations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
